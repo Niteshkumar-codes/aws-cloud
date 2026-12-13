@@ -25,20 +25,6 @@ I use this repository to maintain notes, practice AWS services, explore cloud co
 - [ ] Cloud Deployment
 - [ ] Hands-on Projects
 
-## Repository Structure
-
-```text
-aws-cloud/
-├── cloud-fundamentals/
-├── iam/
-├── ec2/
-├── s3/
-├── vpc/
-├── rds/
-├── security/
-├── projects/
-└── README.md
-```
 
 ## Learning Goals
 
@@ -48,8 +34,4 @@ aws-cloud/
 - Understand cloud security and resource management.
 - Deploy and manage applications using AWS.
 
-## Progress
 
-I will regularly update this repository with learning notes, practical exercises, configurations, and projects as I continue learning AWS.
-
-**Learning step by step. Building consistently.**
